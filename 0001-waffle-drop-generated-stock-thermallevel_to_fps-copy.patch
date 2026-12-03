@@ -1,0 +1,25 @@
+From 59d51ad33a4adab807e2860b2203299c0f17a781 Mon Sep 17 00:00:00 2001
+From: Dipraj <Dipraj63@users.noreply.github.com>
+Date: Thu, 3 Dec 2026 10:43:01 +0000
+Subject: [PATCH] waffle: drop generated stock thermallevel_to_fps copy rule
+ (replaced by gaming map in device tree)
+
+---
+ waffle-vendor.mk | 1 -
+ 1 file changed, 1 deletion(-)
+
+diff --git a/waffle-vendor.mk b/waffle-vendor.mk
+index f05cb53..e02d710 100644
+--- a/waffle-vendor.mk
++++ b/waffle-vendor.mk
+@@ -1414,7 +1414,6 @@ PRODUCT_COPY_FILES += \
+     vendor/oneplus/waffle/proprietary/vendor/etc/display/qdcm_calib_data_vtdr6130_amoled_qsync_cmd_mode_dsi_visionox_panel_with_DSC.json:$(TARGET_COPY_OUT_VENDOR)/etc/display/qdcm_calib_data_vtdr6130_amoled_qsync_cmd_mode_dsi_visionox_panel_with_DSC.json \
+     vendor/oneplus/waffle/proprietary/vendor/etc/display/qdcm_calib_data_vtdr6130_amoled_qsync_video_mode_dsi_visionox_panel_with_DSC.json:$(TARGET_COPY_OUT_VENDOR)/etc/display/qdcm_calib_data_vtdr6130_amoled_qsync_video_mode_dsi_visionox_panel_with_DSC.json \
+     vendor/oneplus/waffle/proprietary/vendor/etc/display/qdcm_calib_data_vtdr6130_amoled_video_mode_dsi_visionox_panel_with_DSC.json:$(TARGET_COPY_OUT_VENDOR)/etc/display/qdcm_calib_data_vtdr6130_amoled_video_mode_dsi_visionox_panel_with_DSC.json \
+-    vendor/oneplus/waffle/proprietary/vendor/etc/display/thermallevel_to_fps.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/thermallevel_to_fps.xml \
+     vendor/oneplus/waffle/proprietary/vendor/etc/dolby_vision.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/dolby_vision.cfg \
+     vendor/oneplus/waffle/proprietary/vendor/etc/init/feature_enabler_client.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/feature_enabler_client.rc \
+     vendor/oneplus/waffle/proprietary/vendor/etc/init/init.qti.graphics.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.qti.graphics.rc \
+-- 
+2.43.0
+
